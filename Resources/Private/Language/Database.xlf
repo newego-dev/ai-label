@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" datatype="plaintext" original="EXT:ne_ai_label/Resources/Private/Language/Database.xlf">
+		<header/>
+		<body>
+			<trans-unit id="tabs.aiLabel">
+				<source>AI labelling</source>
+			</trans-unit>
+
+			<trans-unit id="tx_neailabel_type">
+				<source>AI label</source>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.description">
+				<source>Select a label if this content was created or edited with artificial intelligence. The label is shown in the frontend.</source>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.none">
+				<source>No label</source>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.generated">
+				<source>AI GENERATED</source>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.modified">
+				<source>AI MODIFIED</source>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.generic">
+				<source>AI (general)</source>
+			</trans-unit>
+
+			<trans-unit id="tx_neailabel_style">
+				<source>Label colour</source>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_style.black">
+				<source>Black on white</source>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_style.white">
+				<source>White on black</source>
+			</trans-unit>
+
+			<trans-unit id="tx_neailabel_transparent">
+				<source>Semi-transparent background</source>
+			</trans-unit>
+
+			<trans-unit id="tx_neailabel_text">
+				<source>Override description (ARIA/title)</source>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_text.description">
+				<source>Leave empty to use the standard text of the selected label.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

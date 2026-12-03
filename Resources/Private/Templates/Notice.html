@@ -1,0 +1,39 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+
+<f:variable name="lll" value="LLL:EXT:ne_ai_label/Resources/Private/Language/locallang.xlf:"/>
+
+<f:comment>
+    Whitelist instead of using the setting directly: the value ends up in an icon file
+    path, so it must never carry anything but the two known variants.
+</f:comment>
+<f:variable name="iconStyle" value="black"/>
+<f:if condition="{settings.iconStyle} == 'white'">
+    <f:variable name="iconStyle" value="white"/>
+</f:if>
+
+<f:comment>
+    Every known type is rendered; the JavaScript hides the entries whose badge does not
+    appear on the page, and the whole block if none does. Counting on the server is not
+    possible: on a page cache hit no PHP runs at all, and non cacheable plugins render
+    after the footer.
+</f:comment>
+<section id="ne-ai-label-notice"
+         class="ne-ai-label-notice"
+         tabindex="-1"
+         aria-labelledby="ne-ai-label-notice-heading"
+         data-ai-label-only-if-labelled="{f:if(condition: settings.onlyIfLabelled, then: '1', else: '0')}"
+         data-ai-label-link-hint="{f:translate(key: '{lll}notice.linkHint')}">
+    <h2 id="ne-ai-label-notice-heading" class="ne-ai-label-notice__heading">
+        <f:translate key="{lll}notice.heading"/>
+    </h2>
+    <p class="ne-ai-label-notice__intro">
+        <f:format.raw>{f:translate(key: '{lll}notice.intro')}</f:format.raw>
+    </p>
+    <div class="ne-ai-label-notice__list">
+        <f:for each="{0: 'generated', 1: 'modified', 2: 'generic'}" as="type">
+            <f:render partial="Notice/Item" arguments="{type: type, lll: lll, iconStyle: iconStyle}"/>
+        </f:for>
+    </div>
+</section>
+
+</html>

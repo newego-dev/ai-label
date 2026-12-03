@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<guides
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="https://www.phpdoc.org/projects/guides/latest/guides.xsd"
+    links-are-relative="true"
+>
+    <extension
+        class="\T3Docs\Typo3DocsTheme\DependencyInjection\Typo3DocsThemeExtension"
+        project="AI Label"
+        release="1.0"
+        version="1.0"
+        interlink-shortcode="ne_ai_label"
+        typo3-core-preferred="stable"
+        edit-on-github-branch="main"
+        project-home="https://www.newego.de/typo3-loesungen/typo3-entwicklung/typo3-extension-ai-act/"
+        project-contact="mailto:anfrage@newego.de"
+    />
+
+    <inventory id="t3coreapi" url="https://docs.typo3.org/m/typo3/reference-coreapi/13.4/en-us/"/>
+    <inventory id="t3tsref" url="https://docs.typo3.org/m/typo3/reference-typoscript/13.4/en-us/"/>
+</guides>

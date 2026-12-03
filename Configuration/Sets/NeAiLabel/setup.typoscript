@@ -1,0 +1,25 @@
+page {
+    includeCSS {
+        neAiLabel = EXT:ne_ai_label/Resources/Public/Css/AiLabel.css
+    }
+    includeJSFooter {
+        neAiLabel = EXT:ne_ai_label/Resources/Public/JavaScript/AiLabel.js
+        neAiLabel.defer = 1
+    }
+}
+
+# Explanation of the AI badges. Not rendered automatically: place it where it fits the
+# project, e.g. in the footer template:
+#   <f:cObject typoscriptObjectPath="lib.aiLabelNotice"/>
+# It has to be rendered after the page content, otherwise onlyIfLabelled sees no labels.
+lib.aiLabelNotice = FLUIDTEMPLATE
+lib.aiLabelNotice {
+    templateName = Notice
+    templateRootPaths.10 = EXT:ne_ai_label/Resources/Private/Templates/
+    partialRootPaths.10 = EXT:ne_ai_label/Resources/Private/Partials/
+    layoutRootPaths.10 = EXT:ne_ai_label/Resources/Private/Layouts/
+    settings {
+        onlyIfLabelled = {$neAiLabel.notice.onlyIfLabelled}
+        iconStyle = {$neAiLabel.notice.iconStyle}
+    }
+}

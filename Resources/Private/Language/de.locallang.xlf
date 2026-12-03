@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:ne_ai_label/Resources/Private/Language/locallang.xlf">
+		<header/>
+		<body>
+			<trans-unit id="label.generated">
+				<source>This content was created entirely with artificial intelligence.</source>
+				<target>Dieser Inhalt wurde vollständig mit künstlicher Intelligenz erzeugt.</target>
+			</trans-unit>
+			<trans-unit id="label.modified">
+				<source>This content was partly altered with artificial intelligence.</source>
+				<target>Dieser Inhalt wurde teilweise mit künstlicher Intelligenz verändert.</target>
+			</trans-unit>
+			<trans-unit id="label.generic">
+				<source>Artificial intelligence was used in creating or altering this content.</source>
+				<target>Bei der Erstellung oder Veränderung dieses Inhalts wurde künstliche Intelligenz eingesetzt.</target>
+			</trans-unit>
+			<trans-unit id="notice.linkHint">
+				<source>AI labelling, jump to the explanation</source>
+				<target>KI-Kennzeichnung, zur Erklärung springen</target>
+			</trans-unit>
+			<trans-unit id="notice.heading">
+				<source>Labelling of AI generated content</source>
+				<target>Kennzeichnung von KI-Inhalten</target>
+			</trans-unit>
+			<trans-unit id="notice.intro">
+				<source>Content on this website that was created or edited with artificial intelligence carries one of the following labels.</source>
+				<target>Inhalte auf dieser Website, die mit Künstlicher Intelligenz erstellt oder bearbeitet wurden, sind mit einer der folgenden Kennzeichnungen versehen.</target>
+			</trans-unit>
+			<trans-unit id="notice.generated.term">
+				<source>AI GENERATED</source>
+				<target>AI GENERATED</target>
+			</trans-unit>
+			<trans-unit id="notice.generated.description">
+				<source>This label indicates that the content shown was created entirely with artificial intelligence. The marking makes the way it was created transparent and refers to the transparency requirements of Article 50 of the European AI Act.</source>
+				<target>Diese Kennzeichnung weist darauf hin, dass der dargestellte Inhalt vollständig mit künstlicher Intelligenz erzeugt wurde. Die Markierung macht die Art der Erstellung transparent und erfolgt unter Bezugnahme auf die Transparenzvorgaben aus Artikel 50 des europäischen AI Act.</target>
+			</trans-unit>
+			<trans-unit id="notice.modified.term">
+				<source>AI MODIFIED</source>
+				<target>AI MODIFIED</target>
+			</trans-unit>
+			<trans-unit id="notice.modified.description">
+				<source>This label indicates that existing content was supplemented, edited or altered with artificial intelligence. The marking makes the way it was edited transparent and refers to the transparency requirements of Article 50 of the European AI Act.</source>
+				<target>Diese Kennzeichnung weist darauf hin, dass ein bereits vorhandener Inhalt mithilfe künstlicher Intelligenz ergänzt, bearbeitet oder verändert wurde. Die Markierung macht die Art der Bearbeitung transparent und erfolgt unter Bezugnahme auf die Transparenzvorgaben aus Artikel 50 des europäischen AI Act.</target>
+			</trans-unit>
+			<trans-unit id="notice.generic.term">
+				<source>AI</source>
+				<target>AI</target>
+			</trans-unit>
+			<trans-unit id="notice.generic.description">
+				<source>This label indicates that artificial intelligence was used in creating or altering this content. The marking makes the use of AI transparent and refers to the transparency requirements of Article 50 of the European AI Act.</source>
+				<target>Diese Kennzeichnung weist darauf hin, dass künstliche Intelligenz bei der Erstellung oder Veränderung dieses Inhalts eingesetzt wurde. Die Markierung macht den Einsatz von KI transparent und erfolgt unter Bezugnahme auf die Transparenzvorgaben aus Artikel 50 des europäischen AI Act.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

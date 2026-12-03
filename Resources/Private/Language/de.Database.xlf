@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.0">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:ne_ai_label/Resources/Private/Language/Database.xlf">
+		<header/>
+		<body>
+			<trans-unit id="tabs.aiLabel">
+				<source>AI labelling</source>
+				<target>KI-Kennzeichnung</target>
+			</trans-unit>
+
+			<trans-unit id="tx_neailabel_type">
+				<source>AI label</source>
+				<target>KI-Kennzeichnung</target>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.description">
+				<source>Select a label if this content was created or edited with artificial intelligence. The label is shown in the frontend.</source>
+				<target>Kennzeichnung auswählen, wenn dieser Inhalt mit Künstlicher Intelligenz erstellt oder bearbeitet wurde. Das Icon wird im Frontend angezeigt.</target>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.none">
+				<source>No label</source>
+				<target>Keine Kennzeichnung</target>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.generated">
+				<source>AI GENERATED</source>
+				<target>AI GENERATED (mit KI erstellt)</target>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.modified">
+				<source>AI MODIFIED</source>
+				<target>AI MODIFIED (mit KI bearbeitet)</target>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_type.generic">
+				<source>AI (general)</source>
+				<target>AI (allgemein)</target>
+			</trans-unit>
+
+			<trans-unit id="tx_neailabel_style">
+				<source>Label colour</source>
+				<target>Farbvariante</target>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_style.black">
+				<source>Black on white</source>
+				<target>Schwarz auf Weiß</target>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_style.white">
+				<source>White on black</source>
+				<target>Weiß auf Schwarz</target>
+			</trans-unit>
+
+			<trans-unit id="tx_neailabel_transparent">
+				<source>Semi-transparent background</source>
+				<target>Hintergrund halbtransparent</target>
+			</trans-unit>
+
+			<trans-unit id="tx_neailabel_text">
+				<source>Override description (ARIA/title)</source>
+				<target>Beschreibungstext überschreiben (ARIA/Title)</target>
+			</trans-unit>
+			<trans-unit id="tx_neailabel_text.description">
+				<source>Leave empty to use the standard text of the selected label.</source>
+				<target>Leer lassen, um den Standardtext der gewählten Kennzeichnung zu verwenden.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

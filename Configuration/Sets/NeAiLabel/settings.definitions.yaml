@@ -1,0 +1,17 @@
+settings:
+  # Site settings instead of TypoScript constants on purpose: this set is loaded last, so
+  # constants defined here would win over a project override. Site settings are overridden
+  # per site in config/sites/*/settings.yaml and stay editable in the backend.
+  neAiLabel.notice.onlyIfLabelled:
+    label: 'AI notice: only on pages with labels'
+    description: 'Render lib.aiLabelNotice only if at least one AI badge was output on the page.'
+    type: bool
+    default: true
+  neAiLabel.notice.iconStyle:
+    label: 'AI notice: badge variant'
+    description: 'Badge variant shown inside the notice. Use white on dark backgrounds.'
+    type: string
+    enum:
+      black: 'Black on white'
+      white: 'White on black'
+    default: 'black'

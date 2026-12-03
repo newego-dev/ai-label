@@ -1,0 +1,58 @@
+name: Publish to TER
+
+# Publishes a tagged release to the TYPO3 Extension Repository.
+#
+# Prerequisites:
+#   1. The extension key ne_ai_label is registered at https://extensions.typo3.org.
+#   2. A TYPO3 access token with the scope "extension:write" is stored as the repository
+#      secret TYPO3_API_TOKEN (https://my.typo3.org > Access tokens).
+#
+# Release flow:
+#   composer exec -- tailor set-version 1.2.3
+#   git commit -am "[RELEASE] 1.2.3" && git tag 1.2.3 && git push --follow-tags
+
+on:
+  push:
+    tags:
+      - '[0-9]+.[0-9]+.[0-9]+'
+
+jobs:
+  publish:
+    name: Publish to TER
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Read the version from the tag
+        id: version
+        run: echo "number=${GITHUB_REF#refs/tags/}" >> "$GITHUB_OUTPUT"
+
+      - name: Set up PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          extensions: intl, mbstring, json, zip, curl
+          tools: composer:v2
+          coverage: none
+
+      - name: Install tailor
+        run: composer global require typo3/tailor --prefer-dist --no-progress
+
+      - name: Check that ext_emconf.php matches the tag
+        run: |
+          emconf_version="$(php -r '$_EXTKEY = "ne_ai_label"; include "ext_emconf.php"; echo $EM_CONF[$_EXTKEY]["version"];')"
+          if [ "$emconf_version" != "${{ steps.version.outputs.number }}" ]; then
+            echo "ext_emconf.php says $emconf_version, the tag says ${{ steps.version.outputs.number }}."
+            echo "Run 'composer exec -- tailor set-version ${{ steps.version.outputs.number }}' before tagging."
+            exit 1
+          fi
+
+      - name: Publish
+        env:
+          TYPO3_API_TOKEN: ${{ secrets.TYPO3_API_TOKEN }}
+        run: >
+          php "$(composer global config home)/vendor/bin/tailor" ter:publish
+          --comment "Released ${{ steps.version.outputs.number }}"
+          "${{ steps.version.outputs.number }}"

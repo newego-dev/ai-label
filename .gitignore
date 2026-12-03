@@ -1,0 +1,19 @@
+/.Build/
+/composer.lock
+/var/
+/public/
+
+# Editor and tooling
+/.idea/
+/.vscode/
+/.fleet/
+/.claude/
+/.php-cs-fixer.cache
+/.phpunit.result.cache
+/.phpunit.cache/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+# Keep development-only files out of the dist archive that Packagist and the TER build
+# from a tag. Only what an installation actually needs is shipped.
+/.github/            export-ignore
+/Build/              export-ignore
+/Tests/              export-ignore
+/.gitattributes      export-ignore
+/.gitignore          export-ignore
+/.php-cs-fixer.php   export-ignore
+/phpstan.neon        export-ignore
+/phpunit.xml.dist    export-ignore
+
+# Normalise line endings so a checkout on Windows does not change file hashes.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary

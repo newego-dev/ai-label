@@ -1,0 +1,30 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  NEWEGO\NeAiLabel\:
+    resource: '../Classes/*'
+    exclude:
+      # Value objects and the decorator, which is registered explicitly below.
+      - '../Classes/Domain/*'
+      - '../Classes/Dto/*'
+      - '../Classes/Event/*'
+      - '../Classes/Tca/*'
+      - '../Classes/ViewHelpers/Decorator/*'
+
+  # ext:fluid tags every ViewHelperInterface implementation as a public, non-shared service, so the
+  # ViewHelperResolver fetches them from the container. That makes decoration the extension point:
+  # it chains with other decorators instead of silently winning like a namespace override would.
+  NEWEGO\NeAiLabel\ViewHelpers\Decorator\FluidImageDecorator:
+    class: NEWEGO\NeAiLabel\ViewHelpers\Decorator\MediaViewHelperDecorator
+    decorates: TYPO3\CMS\Fluid\ViewHelpers\ImageViewHelper
+    arguments:
+      $inner: '@.inner'
+
+  NEWEGO\NeAiLabel\ViewHelpers\Decorator\FluidMediaDecorator:
+    class: NEWEGO\NeAiLabel\ViewHelpers\Decorator\MediaViewHelperDecorator
+    decorates: TYPO3\CMS\Fluid\ViewHelpers\MediaViewHelper
+    arguments:
+      $inner: '@.inner'

@@ -1,0 +1,29 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+
+<f:comment>
+    One explanation entry. Override this partial to change only the wording layout, the
+    whole notice markup lives in Templates/Notice.html.
+
+    details/summary instead of a definition list: the entry has to be collapsible on small
+    screens, and it stays usable without JavaScript. Rendered open, the script closes it
+    below the breakpoint, so without JavaScript the full text is readable everywhere.
+
+    The icon is decorative: the term right next to it carries the same information. It
+    still gets an alt text because SEO checkers (Google, Sistrix, Ahrefs) report an empty
+    alt as missing; aria-hidden keeps screen readers from reading the term twice.
+</f:comment>
+<details class="ne-ai-label-notice__item" data-ai-label-type="{type}" open="open">
+    <summary class="ne-ai-label-notice__term">
+        <img class="ne-ai-label-notice__badge"
+             src="{f:uri.resource(path: 'Icons/AiLabel/ai-{type}-{iconStyle}.svg', extensionName: 'ne_ai_label')}"
+             alt="{f:translate(key: '{lll}notice.{type}.term')}"
+             aria-hidden="true"
+             loading="lazy"/>
+        <span class="ne-ai-label-notice__term-text"><f:translate key="{lll}notice.{type}.term"/></span>
+    </summary>
+    <p class="ne-ai-label-notice__description">
+        <f:format.raw>{f:translate(key: '{lll}notice.{type}.description')}</f:format.raw>
+    </p>
+</details>
+
+</html>
