@@ -11,9 +11,12 @@
         version="1.0"
         interlink-shortcode="ne_ai_label"
         typo3-core-preferred="stable"
+        edit-on-github="newego-dev/ai-label"
         edit-on-github-branch="main"
         project-home="https://www.newego.de/typo3-loesungen/typo3-entwicklung/typo3-extension-ai-act/"
         project-contact="mailto:anfrage@newego.de"
+        project-repository="https://github.com/newego-dev/ai-label"
+        project-issues="https://github.com/newego-dev/ai-label/issues"
     />
 
     <inventory id="t3coreapi" url="https://docs.typo3.org/m/typo3/reference-coreapi/13.4/en-us/"/>

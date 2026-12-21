@@ -5,7 +5,9 @@
     "license": "GPL-2.0-or-later",
     "homepage": "https://www.newego.de/typo3-loesungen/typo3-entwicklung/typo3-extension-ai-act/",
     "support": {
-        "docs": "https://docs.typo3.org/p/newego/ne-ai-label/main/en-us/"
+        "docs": "https://docs.typo3.org/p/newego/ne-ai-label/main/en-us/",
+        "issues": "https://github.com/newego-dev/ai-label/issues",
+        "source": "https://github.com/newego-dev/ai-label"
     },
     "keywords": [
         "TYPO3 CMS",
