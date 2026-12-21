@@ -4,6 +4,9 @@ Transparency labelling for AI generated content. Editors mark an image, a video,
 any other record as created or edited with AI, and the frontend renders the matching badge
 on every output of that content, plus an explanatory notice that says what the badges mean.
 
+More about the extension and the background:
+[newego.de](https://www.newego.de/typo3-loesungen/typo3-entwicklung/typo3-extension-ai-act/)
+
 Three labels exist:
 
 | Label | Meaning |

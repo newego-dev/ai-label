@@ -29,6 +29,9 @@ Three labels exist:
 Next to the badges, the extension ships an explanatory notice that describes what the
 labels mean. It is not rendered automatically, because the right place differs per project.
 
+More about the extension and the background behind it:
+`newego.de <https://www.newego.de/typo3-loesungen/typo3-entwicklung/typo3-extension-ai-act/>`__
+
 Requirements
 ============
 
