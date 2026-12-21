@@ -140,6 +140,9 @@ Accessibility behaviour
 *   Each notice entry is a :html:`<details>` element, rendered open. Below 992px the script
     closes them so the descriptions do not fill a phone screen. Without JavaScript they
     stay open everywhere.
-*   The badge carries its text as :html:`aria-label` and as an SVG :html:`<title>` child,
-    which is the SVG counterpart of an :html:`alt` attribute.
+*   The badge carries its text once, as an SVG :html:`<title>` child, which is the SVG
+    counterpart of an :html:`alt` attribute. It provides both the accessible name and the
+    tooltip. SEO tools that count every :html:`<title>` in the markup may report these as
+    extra page titles. Browsers and search engines do not: inside :html:`<svg>` it is an
+    SVG element.
 *   Scrolling respects :css:`prefers-reduced-motion`.

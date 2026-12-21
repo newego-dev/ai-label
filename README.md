@@ -244,8 +244,10 @@ From cheap to complete:
 - Each notice entry is a `<details>` element, rendered open. Below 992px the script closes
   them so the descriptions do not fill a phone screen. Without JavaScript they stay open
   everywhere, so the full text is always readable.
-- The badge carries its text as `aria-label` and as an SVG `<title>` child, which is the
-  SVG counterpart of an `alt` attribute.
+- The badge carries its text once, as an SVG `<title>` child, which is the SVG counterpart
+  of an `alt` attribute. It provides both the accessible name and the tooltip. SEO tools
+  that count every `<title>` in the markup may report these as extra page titles.
+  Browsers and search engines do not: inside `<svg>` it is an SVG element.
 - Scrolling respects `prefers-reduced-motion`.
 
 ## Extension point

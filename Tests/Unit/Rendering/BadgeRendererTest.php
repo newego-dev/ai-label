@@ -45,9 +45,9 @@ final class BadgeRendererTest extends TestCase
         self::assertStringContainsString('data-ai-label-type="generated"', $badge);
         self::assertStringContainsString('role="img"', $badge);
         self::assertStringContainsString('focusable="false"', $badge);
-        self::assertStringContainsString('aria-label="AI GENERATED"', $badge);
-        self::assertStringContainsString('title="AI GENERATED"', $badge);
         self::assertStringContainsString('<title>AI GENERATED</title>', $badge);
+        // The text appears once only, so screen readers do not read it as name and description.
+        self::assertSame(1, substr_count($badge, 'AI GENERATED'));
     }
 
     #[Test]

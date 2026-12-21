@@ -36,7 +36,7 @@ class BadgeRenderer
 
         $text = htmlspecialchars($label->getText(), self::ESCAPE_FLAGS);
 
-        return $this->addTitleChild($this->addRootAttributes($svg, $label, $text), $text);
+        return $this->addTitleChild($this->addRootAttributes($svg, $label), $text);
     }
 
     /**
@@ -54,11 +54,10 @@ class BadgeRenderer
     }
 
     /**
-     * aria-label carries the accessible name, the title attribute the tooltip.
-     *
-     * @param string $text already escaped label text
+     * No aria-label: the <title> child already provides the accessible name, and a second
+     * copy of the text would be exposed as description and read twice.
      */
-    private function addRootAttributes(string $svg, AiLabel $label, string $text): string
+    private function addRootAttributes(string $svg, AiLabel $label): string
     {
         return substr_replace(
             $svg,
@@ -66,9 +65,7 @@ class BadgeRenderer
                 // The type is carried on the badge itself so the notice can be reduced to
                 // the types actually present, which only the DOM knows: page cache and non
                 // cacheable plugins make a server side count unreliable.
-                '<svg class="ne-ai-label__icon" data-ai-label-type="%2$s" role="img" focusable="false"'
-                . ' aria-label="%1$s" title="%1$s" ',
-                $text,
+                '<svg class="ne-ai-label__icon" data-ai-label-type="%s" role="img" focusable="false" ',
                 htmlspecialchars($label->getType()->value, self::ESCAPE_FLAGS)
             ),
             0,
@@ -78,6 +75,7 @@ class BadgeRenderer
 
     /**
      * The <title> child is the SVG counterpart of an alt attribute, which <svg> has not.
+     * It is both the accessible name and the tooltip.
      *
      * @param string $text already escaped label text
      */

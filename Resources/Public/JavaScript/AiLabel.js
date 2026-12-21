@@ -87,8 +87,11 @@
 
         icon.setAttribute('tabindex', '0');
         icon.setAttribute('role', 'link');
-        if (hint !== '') {
-            icon.setAttribute('aria-label', (icon.getAttribute('aria-label') || '') + ' – ' + hint);
+        // Extends the <title>, which is the accessible name. An aria-label would turn the
+        // <title> into a description and make screen readers read the text twice.
+        var title = icon.querySelector('title');
+        if (hint !== '' && title) {
+            title.textContent += ' – ' + hint;
         }
         icon.addEventListener('keydown', onKeydown);
     }
