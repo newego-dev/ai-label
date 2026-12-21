@@ -300,35 +300,6 @@ Individually:
 | `composer test:phpstan` | Static analysis, PHPStan level 8 |
 | `composer test:unit` | Unit tests |
 
-## Releasing
-
-Releases go to the TER through [typo3/tailor](https://github.com/TYPO3/tailor), driven by
-the GitHub Action in `.github/workflows/ter-release.yml`.
-
-One-time setup:
-
-1. Register the extension key:
-
-   ```bash
-   composer exec -- tailor ter:register ne_ai_label
-   ```
-
-2. Create a TYPO3 access token with the scope `extension:write` at
-   [my.typo3.org](https://my.typo3.org) and store it as the repository secret
-   `TYPO3_API_TOKEN`.
-
-Per release:
-
-```bash
-composer exec -- tailor set-version 1.2.3
-git commit -am "[RELEASE] 1.2.3"
-git tag 1.2.3
-git push --follow-tags
-```
-
-The workflow checks that `ext_emconf.php` matches the tag and refuses to publish if it does
-not.
-
 ## Legal notice
 
 This extension is a technical building block. It does not decide which of your content has
