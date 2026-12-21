@@ -5,7 +5,7 @@ name: Publish to TER
 # Prerequisites:
 #   1. The extension key ne_ai_label is registered at https://extensions.typo3.org.
 #   2. A TYPO3 access token with the scope "extension:write" is stored as the repository
-#      secret TYPO3_API_TOKEN (https://my.typo3.org > Access tokens).
+#      secret TYPO3_API_TOKEN (https://extensions.typo3.org/my-access-tokens/create/).
 #
 # Release flow:
 #   composer exec -- tailor set-version 1.2.3
